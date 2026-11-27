@@ -63,6 +63,7 @@ the same numbers and shows their history:
 - Calculator, every fee on one order: <https://sellerfeetools.com/tools/etsy-fee-calculator>
 - Rate pages with change history, per country: <https://sellerfeetools.com/rates>
 - Public change log with before/after values: <https://sellerfeetools.com/changes>
+- RSS feed of the same fee changes, one item per rate change: <https://sellerfeetools.com/changes.xml>
 
 The site monitors Etsy's fee page daily and queues any diff for human review, so the numbers either
 match the source or the change log says when they stopped matching.
