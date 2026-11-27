@@ -1,0 +1,726 @@
+{
+  "$schema": "https://schema.org/Dataset",
+  "name": "Etsy seller fee rates, September 2026",
+  "description": "Every fee Etsy applies to a sale, by seller country, with the 22 June 2026 regulatory operating fee revision. Rates verified against Etsy SEC filings and cross-checked against multiple sources.",
+  "url": "https://sellerfeetools.com/rates",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "creator": {
+    "@type": "Organization",
+    "name": "SellerFeeTools",
+    "url": "https://sellerfeetools.com/",
+    "email": "tslatoken@gmail.com"
+  },
+  "datePublished": "2026-09-18",
+  "dateModified": "2026-09-18",
+  "temporalCoverage": "2024-01-01/2026-09-18",
+  "spatialCoverage": "17 seller countries",
+  "variableMeasured": [
+    "listing fee",
+    "transaction fee",
+    "payment processing rate",
+    "payment processing fixed fee",
+    "regulatory operating fee",
+    "Offsite Ads rate",
+    "currency conversion fee",
+    "VAT/GST on Etsy fees"
+  ],
+  "citation": "https://www.etsy.com/legal/fees/",
+  "notes": "Etsy's own fee page is authoritative. Where this dataset and etsy.com/legal/fees disagree, that page is correct. It could not be fetched automatically during construction, so every rate was cross-checked against multiple sources instead.",
+  "globalFees": {
+    "listingFee": {
+      "amount": 0.2,
+      "currency": "USD",
+      "basis": "per unit sold, per listing. Multi-quantity listings charge per unit, not once at sell-out.",
+      "confidence": "high",
+      "source": "Etsy SEC filing",
+      "display": "$0.20 per unit sold"
+    },
+    "transactionFee": {
+      "rate": 0.065,
+      "basis": "item price + shipping + gift wrap",
+      "raisedFrom": 0.05,
+      "raisedOn": "2022-04-11",
+      "confidence": "high",
+      "source": "Etsy SEC filing",
+      "display": "6.5%"
+    },
+    "offsiteAds": {
+      "standardRate": 0.15,
+      "standardWho": "under $10,000 trailing 12-month sales, can opt out",
+      "mandatoryRate": 0.12,
+      "mandatoryWho": "$10,000 or more trailing 12-month sales, cannot opt out",
+      "capPerOrder": 100,
+      "capTriggerPrice": 666.67,
+      "stacksOnTransactionFee": true,
+      "commonError": "Some guides state the 15% replaces the 6.5% transaction fee. It does not — it is charged in addition.",
+      "confidence": "high",
+      "source": "Etsy SEC filing",
+      "display": "15% standard / 12% mandatory, capped at $100 per order"
+    },
+    "currencyConversion": {
+      "rate": 0.025,
+      "appliesWhen": "listing currency differs from deposit currency",
+      "confidence": "high",
+      "source": "Etsy SEC filing",
+      "display": "2.5%"
+    }
+  },
+  "byCountry": [
+    {
+      "code": "US",
+      "country": "United States",
+      "currency": "USD",
+      "symbol": "$",
+      "paymentProcessing": {
+        "rate": 0.03,
+        "fixed": 0.25,
+        "confidence": "high",
+        "display": "3.0% + $0.25"
+      },
+      "regulatoryOperatingFee": {
+        "rate": 0.0,
+        "confidence": "high",
+        "note": null,
+        "display": "not charged"
+      },
+      "vatGstOnEtsyFees": {
+        "rate": 0.0,
+        "confidence": "low",
+        "note": null,
+        "display": "not modelled"
+      }
+    },
+    {
+      "code": "GB",
+      "country": "United Kingdom",
+      "currency": "GBP",
+      "symbol": "£",
+      "paymentProcessing": {
+        "rate": 0.04,
+        "fixed": 0.2,
+        "confidence": "high",
+        "display": "4.0% + £0.20"
+      },
+      "regulatoryOperatingFee": {
+        "rate": 0.0048,
+        "confidence": "high",
+        "note": null,
+        "display": "0.48%"
+      },
+      "vatGstOnEtsyFees": {
+        "rate": 0.2,
+        "confidence": "low",
+        "note": "Etsy publishes no consolidated table; this is the national VAT/GST rate.",
+        "display": "20%"
+      }
+    },
+    {
+      "code": "CA",
+      "country": "Canada",
+      "currency": "CAD",
+      "symbol": "C$",
+      "paymentProcessing": {
+        "rate": 0.03,
+        "fixed": 0.25,
+        "confidence": "high",
+        "display": "3.0% + C$0.25"
+      },
+      "regulatoryOperatingFee": {
+        "rate": 0.0115,
+        "confidence": "conflicting",
+        "note": "Most sources give 1.15%, one gives 0.50%. This dataset uses 1.15%.",
+        "display": "1.15%"
+      },
+      "vatGstOnEtsyFees": {
+        "rate": 0.0,
+        "confidence": "low",
+        "note": null,
+        "display": "not modelled"
+      }
+    },
+    {
+      "code": "AU",
+      "country": "Australia",
+      "currency": "AUD",
+      "symbol": "A$",
+      "paymentProcessing": {
+        "rate": 0.03,
+        "fixed": 0.25,
+        "confidence": "high",
+        "display": "3.0% + A$0.25"
+      },
+      "regulatoryOperatingFee": {
+        "rate": 0.0,
+        "confidence": "high",
+        "note": null,
+        "display": "not charged"
+      },
+      "vatGstOnEtsyFees": {
+        "rate": 0.1,
+        "confidence": "low",
+        "note": "Etsy publishes no consolidated table; this is the national VAT/GST rate.",
+        "display": "10%"
+      }
+    },
+    {
+      "code": "DE",
+      "country": "Germany",
+      "currency": "EUR",
+      "symbol": "€",
+      "paymentProcessing": {
+        "rate": 0.04,
+        "fixed": 0.3,
+        "confidence": "high",
+        "display": "4.0% + €0.30"
+      },
+      "regulatoryOperatingFee": {
+        "rate": 0.0,
+        "confidence": "high",
+        "note": null,
+        "display": "not charged"
+      },
+      "vatGstOnEtsyFees": {
+        "rate": 0.19,
+        "confidence": "low",
+        "note": "Etsy publishes no consolidated table; this is the national VAT/GST rate.",
+        "display": "19%"
+      }
+    },
+    {
+      "code": "FR",
+      "country": "France",
+      "currency": "EUR",
+      "symbol": "€",
+      "paymentProcessing": {
+        "rate": 0.04,
+        "fixed": 0.3,
+        "confidence": "high",
+        "display": "4.0% + €0.30"
+      },
+      "regulatoryOperatingFee": {
+        "rate": 0.0114,
+        "confidence": "high",
+        "note": null,
+        "display": "1.14%"
+      },
+      "vatGstOnEtsyFees": {
+        "rate": 0.2,
+        "confidence": "low",
+        "note": "Etsy publishes no consolidated table; this is the national VAT/GST rate.",
+        "display": "20%"
+      }
+    },
+    {
+      "code": "IT",
+      "country": "Italy",
+      "currency": "EUR",
+      "symbol": "€",
+      "paymentProcessing": {
+        "rate": 0.04,
+        "fixed": 0.3,
+        "confidence": "high",
+        "display": "4.0% + €0.30"
+      },
+      "regulatoryOperatingFee": {
+        "rate": 0.008,
+        "confidence": "high",
+        "note": null,
+        "display": "0.80%"
+      },
+      "vatGstOnEtsyFees": {
+        "rate": 0.22,
+        "confidence": "low",
+        "note": "Etsy publishes no consolidated table; this is the national VAT/GST rate.",
+        "display": "22%"
+      }
+    },
+    {
+      "code": "ES",
+      "country": "Spain",
+      "currency": "EUR",
+      "symbol": "€",
+      "paymentProcessing": {
+        "rate": 0.04,
+        "fixed": 0.3,
+        "confidence": "high",
+        "display": "4.0% + €0.30"
+      },
+      "regulatoryOperatingFee": {
+        "rate": 0.0088,
+        "confidence": "high",
+        "note": null,
+        "display": "0.88%"
+      },
+      "vatGstOnEtsyFees": {
+        "rate": 0.21,
+        "confidence": "low",
+        "note": "Etsy publishes no consolidated table; this is the national VAT/GST rate.",
+        "display": "21%"
+      }
+    },
+    {
+      "code": "NL",
+      "country": "Netherlands",
+      "currency": "EUR",
+      "symbol": "€",
+      "paymentProcessing": {
+        "rate": 0.04,
+        "fixed": 0.3,
+        "confidence": "high",
+        "display": "4.0% + €0.30"
+      },
+      "regulatoryOperatingFee": {
+        "rate": 0.0,
+        "confidence": "high",
+        "note": null,
+        "display": "not charged"
+      },
+      "vatGstOnEtsyFees": {
+        "rate": 0.21,
+        "confidence": "low",
+        "note": "Etsy publishes no consolidated table; this is the national VAT/GST rate.",
+        "display": "21%"
+      }
+    },
+    {
+      "code": "IE",
+      "country": "Ireland",
+      "currency": "EUR",
+      "symbol": "€",
+      "paymentProcessing": {
+        "rate": 0.04,
+        "fixed": 0.3,
+        "confidence": "high",
+        "display": "4.0% + €0.30"
+      },
+      "regulatoryOperatingFee": {
+        "rate": 0.0,
+        "confidence": "high",
+        "note": null,
+        "display": "not charged"
+      },
+      "vatGstOnEtsyFees": {
+        "rate": 0.23,
+        "confidence": "low",
+        "note": "Etsy publishes no consolidated table; this is the national VAT/GST rate.",
+        "display": "23%"
+      }
+    },
+    {
+      "code": "AT",
+      "country": "Austria",
+      "currency": "EUR",
+      "symbol": "€",
+      "paymentProcessing": {
+        "rate": 0.04,
+        "fixed": 0.3,
+        "confidence": "high",
+        "display": "4.0% + €0.30"
+      },
+      "regulatoryOperatingFee": {
+        "rate": 0.0,
+        "confidence": "high",
+        "note": null,
+        "display": "not charged"
+      },
+      "vatGstOnEtsyFees": {
+        "rate": 0.2,
+        "confidence": "low",
+        "note": "Etsy publishes no consolidated table; this is the national VAT/GST rate.",
+        "display": "20%"
+      }
+    },
+    {
+      "code": "HU",
+      "country": "Hungary",
+      "currency": "EUR",
+      "symbol": "€",
+      "paymentProcessing": {
+        "rate": 0.04,
+        "fixed": 0.3,
+        "confidence": "high",
+        "display": "4.0% + €0.30"
+      },
+      "regulatoryOperatingFee": {
+        "rate": 0.0197,
+        "confidence": "high",
+        "note": null,
+        "display": "1.97%"
+      },
+      "vatGstOnEtsyFees": {
+        "rate": 0.27,
+        "confidence": "low",
+        "note": "Etsy publishes no consolidated table; this is the national VAT/GST rate.",
+        "display": "27%"
+      }
+    },
+    {
+      "code": "TR",
+      "country": "Türkiye",
+      "currency": "EUR",
+      "symbol": "€",
+      "paymentProcessing": {
+        "rate": 0.04,
+        "fixed": 0.3,
+        "confidence": "medium",
+        "display": "4.0% + €0.30"
+      },
+      "regulatoryOperatingFee": {
+        "rate": 0.0167,
+        "confidence": "high",
+        "note": null,
+        "display": "1.67%"
+      },
+      "vatGstOnEtsyFees": {
+        "rate": 0.2,
+        "confidence": "low",
+        "note": "Etsy publishes no consolidated table; this is the national VAT/GST rate.",
+        "display": "20%"
+      }
+    },
+    {
+      "code": "IN",
+      "country": "India",
+      "currency": "EUR",
+      "symbol": "€",
+      "paymentProcessing": {
+        "rate": 0.04,
+        "fixed": 0.3,
+        "confidence": "medium",
+        "display": "4.0% + €0.30"
+      },
+      "regulatoryOperatingFee": {
+        "rate": 0.0005,
+        "confidence": "high",
+        "note": null,
+        "display": "0.05%"
+      },
+      "vatGstOnEtsyFees": {
+        "rate": 0.18,
+        "confidence": "low",
+        "note": "Etsy publishes no consolidated table; this is the national VAT/GST rate.",
+        "display": "18%"
+      }
+    },
+    {
+      "code": "NZ",
+      "country": "New Zealand",
+      "currency": "NZD",
+      "symbol": "NZ$",
+      "paymentProcessing": {
+        "rate": 0.03,
+        "fixed": 0.25,
+        "confidence": "medium",
+        "display": "3.0% + NZ$0.25"
+      },
+      "regulatoryOperatingFee": {
+        "rate": 0.0,
+        "confidence": "high",
+        "note": null,
+        "display": "not charged"
+      },
+      "vatGstOnEtsyFees": {
+        "rate": 0.15,
+        "confidence": "low",
+        "note": "Etsy publishes no consolidated table; this is the national VAT/GST rate.",
+        "display": "15%"
+      }
+    },
+    {
+      "code": "VN",
+      "country": "Vietnam",
+      "currency": "EUR",
+      "symbol": "€",
+      "paymentProcessing": {
+        "rate": 0.04,
+        "fixed": 0.3,
+        "confidence": "medium",
+        "display": "4.0% + €0.30"
+      },
+      "regulatoryOperatingFee": {
+        "rate": 0.0124,
+        "confidence": "medium",
+        "note": null,
+        "display": "1.24%"
+      },
+      "vatGstOnEtsyFees": {
+        "rate": 0.0,
+        "confidence": "low",
+        "note": null,
+        "display": "not modelled"
+      }
+    },
+    {
+      "code": "JP",
+      "country": "Japan",
+      "currency": "JPY",
+      "symbol": "¥",
+      "paymentProcessing": {
+        "rate": 0.065,
+        "fixed": 40.0,
+        "confidence": "high",
+        "display": "6.5% + ¥40.00"
+      },
+      "regulatoryOperatingFee": {
+        "rate": 0.0,
+        "confidence": "high",
+        "note": null,
+        "display": "not charged"
+      },
+      "vatGstOnEtsyFees": {
+        "rate": 0.1,
+        "confidence": "low",
+        "note": "Etsy publishes no consolidated table; this is the national VAT/GST rate.",
+        "display": "10%"
+      }
+    }
+  ],
+  "regulatoryFeeChange20260622": {
+    "effectiveOn": "2026-06-22",
+    "announcedOn": "2026-04-22",
+    "changes": [
+      {
+        "code": "FR",
+        "from": 0.0047,
+        "to": 0.0114,
+        "note": "more than doubled",
+        "display": "0.47% → 1.14%"
+      },
+      {
+        "code": "IT",
+        "from": 0.0032,
+        "to": 0.008,
+        "note": "increased 2.5x",
+        "display": "0.32% → 0.80%"
+      },
+      {
+        "code": "ES",
+        "from": 0.0072,
+        "to": 0.0088,
+        "note": "increased",
+        "display": "0.72% → 0.88%"
+      },
+      {
+        "code": "GB",
+        "from": 0.0032,
+        "to": 0.0048,
+        "note": "increased",
+        "display": "0.32% → 0.48%"
+      },
+      {
+        "code": "HU",
+        "from": null,
+        "to": 0.0197,
+        "note": "introduced for the first time",
+        "display": "not charged → 1.97%"
+      },
+      {
+        "code": "TR",
+        "from": 0.0227,
+        "to": 0.0167,
+        "note": "reduced",
+        "display": "2.27% → 1.67%"
+      },
+      {
+        "code": "IN",
+        "from": 0.0029,
+        "to": 0.0005,
+        "note": "reduced",
+        "display": "0.29% → 0.05%"
+      }
+    ]
+  },
+  "effectiveRateExamples": {
+    "description": "US seller, no Offsite Ads, free shipping, item price only",
+    "rows": [
+      {
+        "itemPrice": 3,
+        "totalFees": 0.73,
+        "effectiveRate": 0.245,
+        "display": "$3.00 item, $0.73 fees, 24.5% effective"
+      },
+      {
+        "itemPrice": 5,
+        "totalFees": 0.93,
+        "effectiveRate": 0.185,
+        "display": "$5.00 item, $0.93 fees, 18.5% effective"
+      },
+      {
+        "itemPrice": 10,
+        "totalFees": 1.4,
+        "effectiveRate": 0.14,
+        "display": "$10.00 item, $1.40 fees, 14.0% effective"
+      },
+      {
+        "itemPrice": 25,
+        "totalFees": 2.83,
+        "effectiveRate": 0.113,
+        "display": "$25.00 item, $2.83 fees, 11.3% effective"
+      },
+      {
+        "itemPrice": 50,
+        "totalFees": 5.2,
+        "effectiveRate": 0.104,
+        "display": "$50.00 item, $5.20 fees, 10.4% effective"
+      },
+      {
+        "itemPrice": 100,
+        "totalFees": 9.95,
+        "effectiveRate": 0.0995,
+        "display": "$100.00 item, $9.95 fees, 10.0% effective"
+      }
+    ],
+    "insight": "The same rate card produces a 24.5% effective rate on a $3 item and 9.9% on a $100 item."
+  },
+  "workedExample": {
+    "description": "US seller, $30 item, $5 shipping, no Offsite Ads",
+    "buyerPays": 35.0,
+    "listingFee": 0.2,
+    "transactionFee": 2.27,
+    "paymentProcessing": 1.3,
+    "totalEtsyFees": 3.78,
+    "effectiveRateOfBuyerPaid": 0.108,
+    "sellerReceives": 31.23,
+    "withOffsiteAds": {
+      "adFee": 5.25,
+      "sellerReceives": 25.98,
+      "note": "The ad fee alone is 139% of every other fee combined."
+    },
+    "display": {
+      "buyerPays": "$35.00",
+      "fees": "$3.78 total Etsy fees (10.8% of what the buyer paid)",
+      "sellerReceives": "$31.23",
+      "withOffsiteAds": "ad fee $5.25, seller receives $25.98 — the ad fee alone is 139% of every other fee combined"
+    }
+  },
+  "offsiteAdsBreakEven": {
+    "concept": "maxShare",
+    "formula": "profit_without_ads / (profit_without_ads - profit_with_ads)",
+    "explanation": "The fraction of orders that can be attributed to Offsite Ads before the product stops being profitable on average. Linear, closed-form, no iteration required. Returns 100% when the product is profitable even on ad orders.",
+    "example": {
+      "itemPrice": 20.0,
+      "costs": 15.0,
+      "profitWithoutAds": 2.65,
+      "profitWithAds": -0.35,
+      "maxShare": 0.883,
+      "display": "88.3% — above this share of ad-attributed orders, the product loses money on average"
+    }
+  },
+  "otherCosts": {
+    "shopSetupFee": {
+      "min": 15,
+      "max": 29,
+      "currency": "USD",
+      "oneTime": true,
+      "introduced": 2024,
+      "confidence": "high"
+    },
+    "etsyPlus": {
+      "amount": 10,
+      "currency": "USD",
+      "period": "month",
+      "includes": "15 listing credits ($3) + $5 Etsy Ads credit",
+      "confidence": "high"
+    },
+    "pattern": {
+      "amount": 15,
+      "currency": "USD",
+      "period": "month",
+      "note": "Pattern sales skip listing and transaction fees but still incur payment processing.",
+      "confidence": "medium"
+    }
+  },
+  "regulatoryFeeHistory": {
+    "unitedKingdom": [
+      {
+        "effective": "2021-06",
+        "rate": 0.0025
+      },
+      {
+        "effective": "2023-07",
+        "rate": 0.0032
+      },
+      {
+        "effective": "2026-06-22",
+        "rate": 0.0048
+      }
+    ],
+    "note": "Old rates are never overwritten — each is closed with an effective_to date, which is why the site can compute an order from any historical date."
+  },
+  "competitorDiscrepancies": [
+    {
+      "issue": "Regulatory operating fee is stale in most competitor calculators",
+      "detail": "The 2026-06-22 change (France 0.47% to 1.14%, Italy 0.32% to 0.80%, and others) is still missing from most calculators ranking for 'etsy fee calculator'.",
+      "ourTreatment": "Rates carry an effective date; the old row is retained and closed rather than overwritten."
+    },
+    {
+      "issue": "Multi-quantity listing fee behaviour is described inconsistently",
+      "detail": "marginory.com states the $0.20 renewal only triggers when all units sell out.",
+      "ourTreatment": "Charged per unit sold. Three independent sources agree; the 'sold out' description is incorrect."
+    },
+    {
+      "issue": "Some sources quote a stale 5% transaction fee",
+      "detail": "growthwillow.com (2025-11-02) lists the US transaction fee as 5%. That rate was raised to 6.5% on 2022-04-11.",
+      "ourTreatment": "6.5%, confirmed against Etsy SEC filings."
+    }
+  ],
+  "workedBenchmarks": {
+    "note": "US seller, no Offsite Ads, free shipping. Derived from the same engine the calculators use.",
+    "cases": [
+      {
+        "item_price": 4.99,
+        "listing": 0.2,
+        "transaction": 0.32,
+        "processing": 0.4,
+        "total": 0.92,
+        "effective_rate": 0.185,
+        "display": "$4.99 item, $0.92 fees, 18.5% effective"
+      },
+      {
+        "item_price": 9.99,
+        "listing": 0.2,
+        "transaction": 0.65,
+        "processing": 0.55,
+        "total": 1.4,
+        "effective_rate": 0.14,
+        "display": "$9.99 item, $1.40 fees, 14.0% effective"
+      },
+      {
+        "item_price": 19.99,
+        "listing": 0.2,
+        "transaction": 1.3,
+        "processing": 0.85,
+        "total": 2.35,
+        "effective_rate": 0.118,
+        "display": "$19.99 item, $2.35 fees, 11.8% effective"
+      },
+      {
+        "item_price": 29.99,
+        "listing": 0.2,
+        "transaction": 1.95,
+        "processing": 1.15,
+        "total": 3.3,
+        "effective_rate": 0.11,
+        "display": "$29.99 item, $3.30 fees, 11.0% effective"
+      },
+      {
+        "item_price": 49.99,
+        "listing": 0.2,
+        "transaction": 3.25,
+        "processing": 1.75,
+        "total": 5.2,
+        "effective_rate": 0.104,
+        "display": "$49.99 item, $5.20 fees, 10.4% effective"
+      },
+      {
+        "item_price": 99.99,
+        "listing": 0.2,
+        "transaction": 6.5,
+        "processing": 3.25,
+        "total": 9.95,
+        "effective_rate": 0.1,
+        "display": "$99.99 item, $9.95 fees, 10.0% effective"
+      }
+    ]
+  }
+}
